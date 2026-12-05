@@ -5,7 +5,7 @@ Thanks for helping founders get paid. Two kinds of contributions are welcome:
 1. **Add a provider**: an MoR, payment gateway, regional gateway, payout account or company formation service that indie founders can sign up for.
 2. **Update an entry** whose fees or supported seller countries have changed.
 
-Don't want to open a pull request? [Open an issue](../../issues/new/choose) and fill in the form instead.
+Don't want to open a pull request? [Open an issue](https://github.com/atharvtathe/awesome-payment-gateways/issues/new/choose) and fill in the form instead.
 
 ## What qualifies
 
