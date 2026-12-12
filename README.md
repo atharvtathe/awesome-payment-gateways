@@ -1,5 +1,7 @@
 # Awesome Payment Gateways [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+[<img src="media/logo.svg" align="right" width="110" alt="Awesome Payment Gateways logo">](https://github.com/atharvtathe/awesome-payment-gateways)
+
 > Services that let online businesses charge customers and receive the money.
 
 **Scope:** merchant of record platforms, payment gateways, payout accounts and company formation services for SaaS, app and digital product businesses selling anywhere in the world. Fees and seller eligibility come from each provider's own pages. Not included: crypto-only processors, in-person card terminals, and invoicing tools that are not payment providers.

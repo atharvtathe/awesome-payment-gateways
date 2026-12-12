@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640">
+  <rect width="1280" height="640" fill="#0E4D45"/>
+  <g transform="translate(90 160) scale(1.25)"><rect width="256" height="256" rx="56" fill="#0E4D45"/>
+  <path d="M48 214V124a80 80 0 0 1 160 0v90h-36v-90a44 44 0 0 0-88 0v90z" fill="#F6F1E4"/>
+  <circle cx="128" cy="160" r="32" fill="#F2B134"/>
+  <circle cx="128" cy="160" r="21" fill="none" stroke="#B97A0C" stroke-width="5"/>
+  <rect x="36" y="208" width="184" height="14" rx="7" fill="#F6F1E4"/></g>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="480" y="270" font-size="76" font-weight="700" fill="#F6F1E4">Awesome</text>
+    <text x="480" y="356" font-size="76" font-weight="700" fill="#F6F1E4">Payment Gateways</text>
+    <text x="482" y="424" font-size="32" fill="#F2B134">Fees, seller countries and payouts compared</text>
+  </g>
+</svg>
