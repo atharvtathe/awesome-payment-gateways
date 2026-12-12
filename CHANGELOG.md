@@ -6,7 +6,7 @@ Fee changes, country changes and new providers, newest first. Each entry was che
 
 **Worth knowing**
 
-- Lemon Squeezy stopped taking new sign-ups on 16 November 2026 and stops processing payments on 31 March 2027. Stores in Stripe Managed Payments' 37 locations can migrate and pay 1.5% until 1 December 2027; everyone else needs another provider. Lemon Squeezy is removed from the comparison tables and kept in the main table for existing stores.
+- Lemon Squeezy stopped taking new sign-ups on 16 November 2026 and stops processing payments on 31 March 2027. Stores in Stripe Managed Payments' 37 locations can migrate and pay 1.5% until 1 December 2027; everyone else needs another provider. Lemon Squeezy is no longer in the main list; details for existing stores are in [ARCHIVE.md](ARCHIVE.md).
 - Stripe Managed Payments now publishes its fee: 3.5% on top of Stripe processing fees. Added to the $20 sale table ($1.58).
 
 **Changed**
@@ -21,6 +21,7 @@ Fee changes, country changes and new providers, newest first. Each entry was che
 - Payment methods: Polar adds Alipay and Korean cards; Fungies adds buy now pay later and stablecoins; Dodo Payments adds Revolut Pay, Satispay, Touch 'n Go and more.
 - Smaller fixes: Authorize.net's daily batch fee, Telr's flat AED 249/mo tier, Paystack's ₦100 waiver, Relay's Scale list price ($120).
 - Fixed the two links the weekly checker kept flagging.
+- Revolut Business moved to [ARCHIVE.md](ARCHIVE.md) until its fees are confirmed.
 
 **Not rechecked this month** (the provider's page blocked automated reads or served another country): Stripe's US fees, PayPal, Braintree, Revolut Business, Freemius, 2Checkout's fees, PayHere, Xendit, Paymob. These keep their November dates.
 

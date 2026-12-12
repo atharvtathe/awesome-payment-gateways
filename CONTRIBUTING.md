@@ -16,6 +16,7 @@ Don't want to open a pull request? [Open an issue](https://github.com/atharvtath
 Not accepted:
 
 - Crypto-only processors.
+- Providers that are shutting down or whose details can't be confirmed. These go in [ARCHIVE.md](ARCHIVE.md).
 - In-person card terminals.
 - Invoicing or billing tools that are not payment providers themselves.
 - Affiliate or tracking links. Link straight to the provider's pricing or docs page.

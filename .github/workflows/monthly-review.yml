@@ -28,6 +28,7 @@ jobs:
           - [ ] Payment Methods Buyers Can Use, and Disputes and Refunds
           - [ ] What You Can Sell, and Reviews and Payout Holds
           - [ ] Receive Your Payouts and US company services
+          - [ ] ARCHIVE.md: closing and unconfirmed providers
           - [ ] Update **Verified** on every row you checked
           - [ ] Add anything that changed to CHANGELOG.md
           - [ ] Update **Last full review** at the top of the README"
