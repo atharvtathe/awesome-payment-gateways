@@ -37,7 +37,7 @@ body:
     id: fee
     attributes:
       label: Standard fee
-      placeholder: 2.9% + 30¢, or "On request"
+      placeholder: 2.9% + 30¢
   - type: input
     id: countries
     attributes:

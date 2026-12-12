@@ -21,6 +21,7 @@ Fee changes, country changes and new providers, newest first. Each entry was che
 - Payment methods: Polar adds Alipay and Korean cards; Fungies adds buy now pay later and stablecoins; Dodo Payments adds Revolut Pay, Satispay, Touch 'n Go and more.
 - Smaller fixes: Authorize.net's daily batch fee, Telr's flat AED 249/mo tier, Paystack's ₦100 waiver, Relay's Scale list price ($120).
 - Fixed the two links the weekly checker kept flagging.
+- Removed seven providers that publish no rate we could read: FastSpring, PayPro Global, Cleverbridge, 2Checkout, Khalti, iyzico and Paymob. The list now requires a published standard fee.
 - Revolut Business moved to [ARCHIVE.md](ARCHIVE.md) until its fees are confirmed.
 
 **Not rechecked this month** (the provider's page blocked automated reads or served another country): Stripe's US fees, PayPal, Braintree, Revolut Business, Freemius, 2Checkout's fees, PayHere, Xendit, Paymob. These keep their November dates.

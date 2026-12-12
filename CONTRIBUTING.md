@@ -11,7 +11,7 @@ Don't want to open a pull request? [Open an issue](https://github.com/atharvtath
 
 - It accepts online payments for SaaS, apps or digital products.
 - A small business or solo founder can sign up (no enterprise-only sales process).
-- It publishes its fees, or at least says how to get them.
+- It publishes its standard fee. Providers that only quote on request are not listed.
 
 Not accepted:
 
@@ -30,7 +30,7 @@ Every number must come from the provider's **own** page: pricing, docs or help c
 | Column                 | What to write                                                                                                       |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | **Provider**           | `[Name](link to the pricing or fees page)`                                                                          |
-| **Fee**                | The standard card rate, e.g. `2.9% + 30¢`. Say which country it's for if it varies. `On request` if not shown.      |
+| **Fee**                | The standard card rate, e.g. `2.9% + 30¢`. Say which country it's for if it varies.                                 |
 | **Extra fees**         | International cards, currency conversion, payouts, subscriptions, disputes. Only what the provider publishes.       |
 | **Sell from**          | Where the **seller** can be based. Link to the provider's country list.                                             |
 | **No company needed?** | MoRs only. "Yes" only if the provider's own page says individuals or sole traders can sell. Otherwise `Not stated`. |
